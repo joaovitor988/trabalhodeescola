@@ -1,0 +1,22 @@
+# Relatório - Atividades de Recuperação
+
+## 1. Multiplicação de Peixes
+A atividade consistiu em criar um programa que pergunta quantos peixes Bruce deve multiplicar e, em seguida, utiliza um loop para multiplicar o número de peixes por 5. O programa utiliza o método `prompt()` para receber a entrada do usuário e o método `document.write()` para exibir o resultado.
+
+## 2. Probabilidade das Preces
+O código Python calcula a probabilidade de pelo menos uma prece ser atendida ao longo de um ano, considerando que apenas 1 em cada 1000 preces é atendida por dia. A fórmula utilizada é o complemento da probabilidade de nenhuma prece ser atendida.
+
+## 3. Fortuna de Bruce
+Simulamos o dinheiro de Bruce com um loop `while`, onde ele perde 10% de seu dinheiro a cada mês. O código simula o processo até que o dinheiro de Bruce chegue a zero.
+
+## 4. Juros dos Milagres
+A ideia aqui é simular os milagres com juros compostos. A cada dia, o número de milagres dobrou, como se fosse um processo de crescimento exponencial.
+
+## 5. Lago Dividido
+Aqui calculamos a área restante de um lago após a remoção de uma parte com 5 metros de largura e utilizamos o HTML5 Canvas para desenhar a visualização do lago dividido.
+
+## 6. Gráfico de Preces
+Criamos um gráfico de barras utilizando o Chart.js para visualizar quantas preces foram atendidas em três categorias: saúde, dinheiro e amor.
+
+## Conclusão
+As atividades demonstram uma combinação de programação lógica, matemática e visualização. Cada uma das soluções foi estruturada para ensinar conceitos específicos de loops, probabilidades, juros compostos e gráficos dinâmicos.
